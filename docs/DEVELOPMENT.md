@@ -31,7 +31,7 @@ O processo de GCS existe para identificar o que forma o produto, controlar mudan
 
 Todo item novo deve ser rastreável até uma issue. Issue sem DoR não entra em implementação.
 
-Itens típicos sob controle: requisitos, contratos de API, código-fonte, testes, migrations, Dockerfiles, workflows e decisões de arquitetura.
+Itens típicos sob controle: requisitos, contratos de API, código-fonte, testes, SQL de schema (`init.sql` e `patches`), Dockerfiles, workflows e decisões de arquitetura. Neste ciclo o backend não usa Prisma Migrate.
 
 ## Ordem que não se inverte
 

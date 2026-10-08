@@ -50,7 +50,7 @@ Não peça o app inteiro. Não aceite a primeira resposta sem ler nem testar. N�
 
 ## Ordem de trabalho da IA
 
-1. Ler a issue, `PRODUCT.md`, `ARCHITECTURE.md` e o código já existente no repositório certo.
+1. Ler a issue, `PRODUCT.md`, `ARCHITECTURE.md` e o código já existente no repositório certo. No backend, seguir as camadas e o fluxo de banco descritos em `ARCHITECTURE.md`. O passo a passo operacional está em `backend/docs/GUIA.md`.
 2. Se a mudança for cara de desfazer, rascunhar um ADR em `docs/adr/` e parar para o time assinar.
 3. Implementar só a issue. Não misturar frontend e backend sem necessidade, nem duas issues na mesma branch.
 4. Cobrir estados reais: vazio, carregando, erro, dado em cache, conteúdo extremo e permissão negada.

@@ -18,7 +18,7 @@ Check-in de humor **não** é questionário. Pontuação **não** roda no fronte
 ## Stack
 
 - Frontend: React + TypeScript + Vite, mobile-first, Capacitor/WebView. Consome a API. Mínimo de dado no dispositivo.
-- Backend: Node.js + Express + Prisma + PostgreSQL. Módulos: `identity`, `mood`, `questionnaires`, `assessments`, `scoring`, `dashboard`.
+- Backend: Node.js + Express + Prisma + PostgreSQL. Camadas MVC: `routes`, `controllers`, `validators`, `services`, `middlewares`, `utils`. Sem pasta `src/modules`. O banco neste ciclo nasce do SQL (`init.sql` e `patches`); o Prisma não usa Migrate.
 - Produção: Docker Compose, Nginx HTTPS, Oracle Cloud. API sem porta pública direta.
 
 ## Qualidade
