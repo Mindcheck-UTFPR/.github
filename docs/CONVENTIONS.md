@@ -97,6 +97,8 @@ Configure `main` e `develop` com:
 - bloqueio de force push e exclusão;
 - aplicação das regras a administradores, quando possível.
 
+Em `main` e `develop` de `backend` e `frontend`, os checks obrigatórios são `Testes automatizados` e `Build`. O lint roda dentro de `Testes automatizados`. A branch precisa estar atualizada com a base, então a verificação vale para o SHA final da pull request. Force push e exclusão ficam bloqueados, inclusive para administradores.
+
 Para `main`, permita merges somente a partir de `develop` ou `hotfix/*` e associe releases a tags versionadas, por exemplo `v1.0.0`.
 
 ## Qualidade e segurança
